@@ -1,0 +1,7 @@
+site_name: "TBPHP Mikroneedling OEM Laborberichte"
+site_description: "Neunzig Tage vom gravierten Mikroneedling Pen Muster bis zur Eigenmarke in Deutschland"
+docs_dir: "."
+theme:
+  name: readthedocs
+nav:
+  - "Neunzig Tage Leitfaden": index.md
